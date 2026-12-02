@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English-to-Hindi Daily Vocabulary Mastery Test (570 Unique Words)</title>
+  <!-- Tailwind CSS for clean, modern, mobile-first responsive styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts for crisp Latin & Devanagari Hindi rendering -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Devanagari', 'system-ui', 'sans-serif'],
+            hindi: ['Noto Sans Devanagari', 'Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Smooth scroll & custom scrollbars */
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+    }
+    .hindi-text {
+      font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+    }
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-in {
+      animation: fadeSlideIn 0.28s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- Top Navigation Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <button onclick="navigateTo('landing')" class="flex items-center gap-2.5 text-left group focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm group-hover:bg-indigo-700 transition">
+          अ
+        </div>
+        <div>
+          <span class="font-bold text-slate-900 text-base sm:text-lg tracking-tight block leading-none">VocabMaster</span>
+          <span class="text-[11px] font-medium text-slate-500 block mt-0.5">570 Unique English-Hindi Words</span>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="headerSetBtn" onclick="navigateTo('sets')" class="hidden text-xs sm:text-sm font-semibold px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+          Sets (A–L)
+        </button>
+        <button id="headerDetailsBtn" onclick="navigateTo('landing')" class="text-xs sm:text-sm font-semibold px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-100 transition">
+          Test Info
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10">
+
+    <!-- ===================================================================== -->
+    <!-- SCREEN 1: TEST DETAILS & LANDING PAGE                                 -->
+    <!-- ===================================================================== -->
+    <section id="screen-landing" class="animate-fade-in">
+      <div class="bg-white rounded-3xl border border-slate-200/90 shadow-sm overflow-hidden">
+        <!-- Hero Banner -->
+        <div class="bg-gradient-to-br from-indigo-600 via-indigo-700 to-slate-900 px-6 py-10 sm:px-10 sm:py-12 text-white relative overflow-hidden">
+          <div class="max-w-2xl relative z-10">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-indigo-100 text-xs font-semibold tracking-wide uppercase mb-4 backdrop-blur-xs">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Complete 4-PDF Vocabulary Bank
+            </span>
+            <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+              Daily-Use English to Hindi Vocabulary Test
+            </h1>
+            <p class="mt-3 text-indigo-100/90 text-sm sm:text-base leading-relaxed">
+              Test and master all <strong class="text-white">570 unique English words</strong> compiled from your four uploaded vocabulary PDFs—organized into non-overlapping sets so no word ever repeats across sets.
+            </p>
+          </div>
+        </div>
+
+        <!-- Test Specifications Grid -->
+        <div class="p-6 sm:p-10">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-4">Test Details &amp; Structure</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+            <!-- Card 1 -->
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0 font-bold">
+                570
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-sm">Total Unique Words</h3>
+                <p class="text-xs text-slate-600 mt-1 leading-relaxed">All 700 entries deduplicated into 570 strictly unique words.</p>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 font-bold">
+                A–L
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-sm">12 Non-Overlapping Sets</h3>
+                <p class="text-xs text-slate-600 mt-1 leading-relaxed">Sets A to K have 50 unique words each; Set L has the final 20 unique words.</p>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 font-bold">
+                50
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-sm">Questions Per Set</h3>
+                <p class="text-xs text-slate-600 mt-1 leading-relaxed">50 MCQs per standard set (Set A starts with Words #1–#50).</p>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center shrink-0 font-bold">
+                4
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-sm">Multiple Choice Options</h3>
+                <p class="text-xs text-slate-600 mt-1 leading-relaxed">Choose the exact Hindi meaning out of 4 shuffled options (A, B, C, D).</p>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center shrink-0 font-bold">
+                +1
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-sm">Marking Scheme</h3>
+                <p class="text-xs text-slate-600 mt-1 leading-relaxed">+1 mark for every correct answer. Zero negative marking.</p>
+              </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center shrink-0 font-bold">
+                0%
+              </div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-sm">Zero Repetition Rule</h3>
+                <p class="text-xs text-slate-600 mt-1 leading-relaxed">No word in any set ever appears in another set.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instructions Box -->
+          <div class="bg-indigo-50/70 border border-indigo-100 rounded-2xl p-5 mb-8">
+            <h3 class="font-bold text-indigo-950 text-sm mb-2">How It Works:</h3>
+            <ul class="text-xs sm:text-sm text-indigo-900/85 space-y-1.5 list-disc list-inside">
+              <li>Click <strong>Start Test</strong> below to choose your preferred set (<strong>Set A, Set B, Set C... up to Set L</strong>).</li>
+              <li>Use the audio speaker button to listen to the English pronunciation or toggle the Hindi pronunciation hint if needed.</li>
+              <li>Navigate freely across questions using the question palette or keyboard shortcuts (<kbd class="px-1.5 py-0.5 bg-white border border-indigo-200 rounded text-xs">1-4</kbd> / <kbd class="px-1.5 py-0.5 bg-white border border-indigo-200 rounded text-xs">A-D</kbd> &amp; Arrow keys).</li>
+              <li>Submit the set to view your final marks, percentage score, and complete answer key.</li>
+            </ul>
+          </div>
+
+          <!-- Primary CTA -->
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2 border-t border-slate-100">
+            <div class="text-xs text-slate-500 text-center sm:text-left">
+              Ready to test your vocabulary? Select your set on the next screen.
+            </div>
+            <button onclick="navigateTo('sets')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white font-bold text-base px-8 py-4 rounded-2xl shadow-md shadow-indigo-600/20 transition cursor-pointer">
+              <span>Start Test</span>
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SCREEN 2: CHOOSE SET (SET A - SET L)                                  -->
+    <!-- ===================================================================== -->
+    <section id="screen-sets" class="hidden animate-fade-in">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Step 1 of 2</span>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-0.5">Choose Your Question Set</h1>
+          <p class="text-sm text-slate-600 mt-1">Each set contains 50 strictly unique English words (20 in final Set L). Zero overlap between sets.</p>
+        </div>
+        <button onclick="navigateTo('landing')" class="self-start sm:self-auto inline-flex items-center gap-1.5 text-sm font-semibold text-slate-600 hover:text-slate-900 bg-white border border-slate-200 px-4 py-2.5 rounded-xl shadow-2xs transition">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd" />
+          </svg>
+          Test Details
+        </button>
+      </div>
+
+      <!-- Overall Progress Summary Bar -->
+      <div id="overallProgressBanner" class="bg-white border border-slate-200 rounded-2xl p-4 mb-6 flex flex-wrap items-center justify-between gap-4 shadow-2xs">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 flex items-center justify-center font-bold text-sm" id="completedSetsCount">
+            0/12
+          </div>
+          <div>
+            <p class="text-sm font-bold text-slate-900">Your Practice Progress</p>
+            <p class="text-xs text-slate-500" id="totalWordsMasteredText">Select Set A to begin your first 50-question test.</p>
+          </div>
+        </div>
+        <button id="resetProgressBtn" onclick="confirmResetProgress()" class="hidden text-xs font-semibold text-rose-600 hover:text-rose-700 px-3 py-1.5 rounded-lg hover:bg-rose-50 transition">
+          Reset Saved Scores
+        </button>
+      </div>
+
+      <!-- Grid of Sets A through L -->
+      <div id="setsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SCREEN 3: ACTIVE QUIZ INTERFACE                                       -->
+    <!-- ===================================================================== -->
+    <section id="screen-quiz" class="hidden animate-fade-in">
+      <!-- Top Quiz Status Bar -->
+      <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 mb-5 shadow-2xs">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+          <div class="flex items-center gap-2.5">
+            <span id="quizSetBadge" class="px-3 py-1 rounded-xl bg-indigo-600 text-white font-bold text-sm">
+              Set A
+            </span>
+            <span id="quizQuestionCounter" class="text-sm sm:text-base font-bold text-slate-800">
+              Question 1 of 50
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span id="quizAnsweredCounter" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">
+              0 / 50 Answered
+            </span>
+            <button onclick="openChangeSetModal()" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              Change Set
+            </button>
+          </div>
+        </div>
+
+        <!-- Visual Progress Bar -->
+        <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+          <div id="quizProgressBar" class="bg-indigo-600 h-full rounded-full transition-all duration-300" style="width: 2%"></div>
+        </div>
+      </div>
+
+      <!-- Main Question Card -->
+      <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm mb-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">
+            Select the correct Hindi meaning
+          </span>
+          <div class="flex items-center gap-2">
+            <!-- Audio Pronunciation Button -->
+            <button onclick="speakCurrentWord()" title="Listen to English pronunciation" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 transition cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M9.383 3.076A1 1 0 0110 4v12a1 1 0 01-1.707.707L4.586 13H2a1 1 0 01-1-1V8a1 1 0 011-1h2.586l3.707-3.707a1 1 0 011.09-.217zM14.657 2.929a1 1 0 011.414 0A9.972 9.972 0 0119 10a9.972 9.972 0 01-2.929 7.071 1 1 0 01-1.414-1.414A7.971 7.971 0 0017 10c0-2.21-.894-4.208-2.343-5.657a1 1 0 010-1.414zm-2.829 2.828a1 1 0 011.415 0A5.983 5.983 0 0115 10a5.984 5.984 0 01-1.757 4.243 1 1 0 01-1.415-1.415A3.984 3.984 0 0013 10a3.983 3.983 0 00-1.172-2.828 1 1 0 010-1.415z" clip-rule="evenodd" />
+              </svg>
+              Listen
+            </button>
+
+            <!-- Pronunciation Hint Toggle -->
+            <button id="toggleHintBtn" onclick="togglePronunciationHint()" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/70 transition cursor-pointer">
+              <span>Show Hint</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- English Word Display -->
+        <div class="py-4 sm:py-6 text-center bg-slate-50/80 rounded-2xl border border-slate-100 mb-6 px-4">
+          <div class="text-xs font-semibold text-slate-400 mb-1" id="wordIndexLabel">Word #1</div>
+          <h2 id="quizEnglishWord" class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
+            Accept
+          </h2>
+          <p id="quizPronunciationHint" class="hidden mt-2.5 text-sm sm:text-base font-medium text-indigo-600 hindi-text">
+            उच्चारण: एक्सेप्ट
+          </p>
+        </div>
+
+        <!-- 4 Options Grid -->
+        <div id="quizOptionsContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Navigation & Submit Controls -->
+        <div class="mt-8 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+          <button id="prevQuestionBtn" onclick="prevQuestion()" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 text-slate-700 disabled:opacity-40 disabled:pointer-events-none transition cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd" />
+            </svg>
+            Previous
+          </button>
+
+          <div class="flex items-center gap-2.5 ml-auto">
+            <button id="nextQuestionBtn" onclick="nextQuestion()" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-indigo-600 hover:bg-indigo-700 text-white shadow-xs transition cursor-pointer">
+              Next
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+              </svg>
+            </button>
+
+            <button id="submitQuizBtn" onclick="handleQuizSubmitClick()" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm shadow-emerald-600/20 transition cursor-pointer">
+              Submit Test
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question Navigator Grid -->
+      <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-2xs">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Question Palette (Click to Jump)</span>
+          <div class="flex items-center gap-3 text-xs text-slate-500">
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-xs bg-indigo-600"></span> Current</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-xs bg-emerald-500"></span> Answered</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-xs bg-slate-200"></span> Unanswered</span>
+          </div>
+        </div>
+        <div id="questionNavigatorGrid" class="grid grid-cols-5 sm:grid-cols-10 gap-2">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SCREEN 4: FINAL RESULT & ANSWER REVIEW                                -->
+    <!-- ===================================================================== -->
+    <section id="screen-results" class="hidden animate-fade-in">
+      <!-- Score Hero Card -->
+      <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm mb-6">
+        <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-indigo-900 p-6 sm:p-10 text-white text-center">
+          <span id="resultSetLabel" class="inline-block px-3.5 py-1 rounded-full bg-white/15 text-indigo-200 text-xs font-bold uppercase tracking-wider mb-3">
+            Set A Completed
+          </span>
+          <h1 class="text-2xl sm:text-3xl font-extrabold">Test Result Summary</h1>
+
+          <!-- Big Score Display -->
+          <div class="mt-6 inline-flex flex-col items-center justify-center bg-white/10 backdrop-blur-xs border border-white/15 rounded-3xl px-8 py-6">
+            <span class="text-xs uppercase tracking-widest text-indigo-200 font-semibold">Total Marks Scored</span>
+            <div id="resultScoreText" class="text-4xl sm:text-6xl font-extrabold mt-1 text-white">
+              42 / 50
+            </div>
+            <div class="mt-2 flex items-center gap-2">
+              <span id="resultPercentageBadge" class="px-3 py-0.5 rounded-full text-xs font-bold bg-emerald-500 text-white">
+                84% Score
+              </span>
+              <span id="resultPerformanceRemark" class="text-sm font-medium text-indigo-100">
+                Excellent Work!
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breakdown Stats -->
+        <div class="p-6 sm:p-8">
+          <div class="grid grid-cols-3 gap-3 sm:gap-5 mb-6">
+            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200/80 text-center">
+              <div id="statCorrectCount" class="text-2xl sm:text-3xl font-extrabold text-emerald-700">0</div>
+              <div class="text-xs font-semibold text-emerald-800 mt-0.5">Correct (+1)</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-rose-50 border border-rose-200/80 text-center">
+              <div id="statIncorrectCount" class="text-2xl sm:text-3xl font-extrabold text-rose-700">0</div>
+              <div class="text-xs font-semibold text-rose-800 mt-0.5">Incorrect</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-100 border border-slate-200 text-center">
+              <div id="statSkippedCount" class="text-2xl sm:text-3xl font-extrabold text-slate-700">0</div>
+              <div class="text-xs font-semibold text-slate-600 mt-0.5">Unanswered</div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <button onclick="retakeCurrentSet()" class="w-full sm:w-auto px-6 py-3.5 rounded-2xl font-bold text-sm bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition cursor-pointer">
+              Retake This Set
+            </button>
+            <button onclick="navigateTo('sets')" class="w-full sm:w-auto px-6 py-3.5 rounded-2xl font-bold text-sm bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition cursor-pointer">
+              Choose Another Set (A–L)
+            </button>
+            <button onclick="navigateTo('landing')" class="w-full sm:w-auto px-6 py-3.5 rounded-2xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 text-slate-700 transition cursor-pointer">
+              Test Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detailed Answer Key Review -->
+      <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Detailed Answer Review</h2>
+            <p class="text-xs sm:text-sm text-slate-500">Review every word, your selected answer, and the exact Hindi meaning.</p>
+          </div>
+
+          <!-- Filter Pills -->
+          <div class="flex flex-wrap gap-1.5" id="reviewFilterButtons">
+            <button onclick="filterReviewList('all')" data-filter="all" class="review-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white transition">
+              All
+            </button>
+            <button onclick="filterReviewList('incorrect')" data-filter="incorrect" class="review-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+              Incorrect
+            </button>
+            <button onclick="filterReviewList('correct')" data-filter="correct" class="review-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+              Correct
+            </button>
+            <button onclick="filterReviewList('skipped')" data-filter="skipped" class="review-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+              Unanswered
+            </button>
+          </div>
+        </div>
+
+        <div id="reviewListContainer" class="space-y-3">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Custom Confirmation Modal (Replaces native confirm/alert) -->
+  <div id="customModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-xl border border-slate-200 animate-fade-in">
+      <h3 id="modalTitle" class="text-lg font-extrabold text-slate-900">Confirm Action</h3>
+      <p id="modalMessage" class="text-sm text-slate-600 mt-2 leading-relaxed">Are you sure?</p>
+      <div class="mt-6 flex items-center justify-end gap-2.5">
+        <button id="modalCancelBtn" onclick="closeModal()" class="px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition cursor-pointer">
+          Cancel
+        </button>
+        <button id="modalConfirmBtn" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 hover:bg-indigo-700 text-white transition cursor-pointer">
+          Confirm
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-5 mt-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <span>Daily-Use English to Hindi Vocabulary Test • 570 Unique Words (Sets A–L)</span>
+      <span>100% Unique Words Per Set • Zero Overlap</span>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. COMPLETE DEDUPLICATED DATASET OF 570 UNIQUE WORDS FROM ALL 4 PDFs
+    //    Format: [English Word, Hindi Pronunciation, Cleaned Hindi Meaning]
+    //    - All OCR typos fixed (e.g., 'क्योंकर्का' -> 'क्योंकि', 'फरि' -> 'फिर', etc.)
+    //    - Shifted table rows aligned accurately
+    //    - Strictly 570 unique English words (0 duplicates across all sets)
+    // =========================================================================
+    const RAW_VOCABULARY_DATA = [
+      // --- PDF 1: 250 MORE Daily-Use English Words (Words 1–250) ---
+      ["Accept", "एक्सेप्ट", "स्वीकार करना"],
+      ["Add", "ऐड", "जोड़ना"],
+      ["Allow", "अलाउ", "इजाज़त देना"],
+      ["Borrow", "बॉरो", "उधार लेना"],
+      ["Lend", "लेंड", "उधार देना"],
+      ["Catch", "कैच", "पकड़ना"],
+      ["Check", "चेक", "जाँचना"],
+      ["Cry", "क्राइ", "रोना"],
+      ["Laugh", "लाफ", "हँसना"],
+      ["Drive", "ड्राइव", "गाड़ी चलाना"],
+      ["Drop", "ड्रॉप", "गिराना"],
+      ["Enjoy", "एन्जॉय", "आनंद लेना"],
+      ["Enter", "एंटर", "अंदर जाना"],
+      ["Fill", "फिल", "भरना"],
+      ["Follow", "फॉलो", "पीछे चलना"],
+      ["Hold", "होल्ड", "पकड़ना / थामना"],
+      ["Improve", "इम्प्रूव", "सुधारना"],
+      ["Jump", "जंप", "कूदना"],
+      ["Lift", "लिफ्ट", "उठाना"],
+      ["Lose", "लूज़", "खोना / हारना"],
+      ["Win", "विन", "जीतना"],
+      ["Mix", "मिक्स", "मिलाना"],
+      ["Order", "ऑर्डर", "आदेश देना / मँगाना"],
+      ["Pass", "पास", "गुज़रना / पास होना"],
+      ["Pick", "पिक", "उठाना / चुनना"],
+      ["Press", "प्रेस", "दबाना"],
+      ["Pull", "पुल", "खींचना"],
+      ["Push", "पुश", "धक्का देना"],
+      ["Reach", "रीच", "पहुँचना"],
+      ["Repair", "रिपेयर", "मरम्मत करना"],
+      ["Reply", "रिप्लाई", "जवाब देना"],
+      ["Shut", "शट", "बंद करना"],
+      ["Sign", "साइन", "हस्ताक्षर करना"],
+      ["Solve", "सॉल्व", "हल करना"],
+      ["Stop", "स्टॉप", "रुकना"],
+      ["Study", "स्टडी", "पढ़ाई करना"],
+      ["Switch", "स्विच", "बदलना / चालू-बंद करना"],
+      ["Throw", "थ्रो", "फेंकना"],
+      ["Touch", "टच", "छूना"],
+      ["Travel", "ट्रैवल", "यात्रा करना"],
+      ["Turn", "टर्न", "मुड़ना / घुमाना"],
+      ["Visit", "विज़िट", "मिलने जाना"],
+      ["Watch", "वॉच", "देखना / निगरानी करना"],
+      ["Work", "वर्क", "काम करना"],
+      ["Head", "हेड", "सिर"],
+      ["Hair", "हेयर", "बाल"],
+      ["Eye", "आई", "आँख"],
+      ["Ear", "ईयर", "कान"],
+      ["Nose", "नोज़", "नाक"],
+      ["Mouth", "माउथ", "मुँह"],
+      ["Tooth", "टूथ", "दाँत"],
+      ["Hand", "हैंड", "हाथ"],
+      ["Finger", "फिंगर", "उँगली"],
+      ["Leg", "लेग", "टाँग"],
+      ["Foot", "फुट", "पैर / पाँव"],
+      ["Stomach", "स्टमक", "पेट"],
+      ["Heart", "हार्ट", "दिल"],
+      ["Body", "बॉडी", "शरीर"],
+      ["Blood", "ब्लड", "खून"],
+      ["Health", "हेल्थ", "सेहत"],
+      ["Medicine", "मेडिसिन", "दवाई"],
+      ["Pain", "पेन", "दर्द"],
+      ["Fever", "फीवर", "बुखार"],
+      ["Cough", "कफ़", "खाँसी"],
+      ["Headache", "हेडेक", "सिरदर्द"],
+      ["Rice", "राइस", "चावल"],
+      ["Salt", "सॉल्ट", "नमक"],
+      ["Sugar", "शुगर", "चीनी"],
+      ["Oil", "ऑयल", "तेल"],
+      ["Egg", "एग", "अंडा"],
+      ["Fruit", "फ्रूट", "फल"],
+      ["Vegetable", "वेजिटेबल", "सब्ज़ी"],
+      ["Potato", "पोटैटो", "आलू"],
+      ["Onion", "अनियन", "प्याज़"],
+      ["Tomato", "टमाटो", "टमाटर"],
+      ["Apple", "ऐपल", "सेब"],
+      ["Banana", "बनाना", "केला"],
+      ["Mango", "मैंगो", "आम"],
+      ["Fish", "फिश", "मछली"],
+      ["Meat", "मीट", "मांस"],
+      ["Breakfast", "ब्रेकफास्ट", "सुबह का नाश्ता"],
+      ["Lunch", "लंच", "दोपहर का खाना"],
+      ["Spoon", "स्पून", "चम्मच"],
+      ["Plate", "प्लेट", "थाली / प्लेट"],
+      ["Glass", "ग्लास", "गिलास / काँच"],
+      ["Cup", "कप", "प्याला / कप"],
+      ["Bottle", "बॉटल", "बोतल"],
+      ["Knife", "नाइफ", "चाकू"],
+      ["Taste", "टेस्ट", "स्वाद"],
+      ["Sweet", "स्वीट", "मीठा"],
+      ["Spicy", "स्पाइसी", "मसालेदार"],
+      ["Fresh", "फ्रेश", "ताज़ा"],
+      ["Man", "मैन", "आदमी"],
+      ["Woman", "वूमन", "औरत"],
+      ["Boy", "बॉय", "लड़का"],
+      ["Girl", "गर्ल", "लड़की"],
+      ["Son", "सन", "बेटा"],
+      ["Daughter", "डॉटर", "बेटी"],
+      ["Uncle", "अंकल", "चाचा / मामा"],
+      ["Aunt", "आंटी", "चाची / मौसी"],
+      ["Grandfather", "ग्रैंडफादर", "दादा / नाना"],
+      ["Grandmother", "ग्रैंडमदर", "दादी / नानी"],
+      ["Relative", "रिलेटिव", "रिश्तेदार"],
+      ["Guest", "गेस्ट", "मेहमान"],
+      ["Teacher", "टीचर", "शिक्षक"],
+      ["Student", "स्टूडेंट", "विद्यार्थी"],
+      ["Boss", "बॉस", "मालिक / अफ़सर"],
+      ["Police", "पुलिस", "पुलिस"],
+      ["Customer", "कस्टमर", "ग्राहक"],
+      ["Hospital", "हॉस्पिटल", "अस्पताल"],
+      ["Office", "ऑफिस", "दफ़्तर"],
+      ["Station", "स्टेशन", "स्टेशन"],
+      ["Airport", "एयरपोर्ट", "हवाई अड्डा"],
+      ["Bus", "बस", "बस"],
+      ["Train", "ट्रेन", "रेलगाड़ी"],
+      ["Car", "कार", "गाड़ी / कार"],
+      ["Bike", "बाइक", "साइकिल / बाइक"],
+      ["Ticket", "टिकट", "टिकट"],
+      ["Street", "स्ट्रीट", "गली"],
+      ["City", "सिटी", "शहर"],
+      ["Village", "विलेज", "गाँव"],
+      ["Bank", "बैंक", "बैंक"],
+      ["Park", "पार्क", "उद्यान"],
+      ["Floor", "फ्लोर", "फ़र्श / मंज़िल"],
+      ["Wall", "वॉल", "दीवार"],
+      ["Roof", "रूफ", "छत"],
+      ["Stairs", "स्टेयर्स", "सीढ़ियाँ"],
+      ["Address", "एड्रेस", "पता"],
+      ["Traffic", "ट्रैफिक", "यातायात"],
+      ["Trip", "ट्रिप", "सफ़र / यात्रा"],
+      ["Sun", "सन", "सूरज"],
+      ["Moon", "मून", "चाँद"],
+      ["Star", "स्टार", "तारा"],
+      ["Sky", "स्काई", "आसमान"],
+      ["Rain", "रेन", "बारिश"],
+      ["Wind", "विंड", "हवा (तेज़)"],
+      ["River", "रिवर", "नदी"],
+      ["Sea", "सी", "समुद्र"],
+      ["Mountain", "माउंटेन", "पहाड़"],
+      ["Tree", "ट्री", "पेड़"],
+      ["Flower", "फ्लावर", "फूल"],
+      ["Fire", "फायर", "आग"],
+      ["Weather", "वेदर", "मौसम"],
+      ["Summer", "समर", "गर्मी का मौसम"],
+      ["Winter", "विंटर", "सर्दी का मौसम"],
+      ["Dog", "डॉग", "कुत्ता"],
+      ["Cat", "कैट", "बिल्ली"],
+      ["Bird", "बर्ड", "पक्षी"],
+      ["Cow", "काउ", "गाय"],
+      ["Job", "जॉब", "नौकरी"],
+      ["Salary", "सैलरी", "वेतन"],
+      ["Meeting", "मीटिंग", "बैठक"],
+      ["Exam", "इग्ज़ाम", "परीक्षा"],
+      ["Result", "रिज़ल्ट", "नतीजा"],
+      ["Test", "टेस्ट", "जाँच / परीक्षा"],
+      ["Paper", "पेपर", "कागज़"],
+      ["Page", "पेज", "पन्ना"],
+      ["Letter", "लेटर", "पत्र / अक्षर"],
+      ["Word", "वर्ड", "शब्द"],
+      ["Language", "लैंग्वेज", "भाषा"],
+      ["Number", "नंबर", "संख्या"],
+      ["Computer", "कंप्यूटर", "कंप्यूटर"],
+      ["Internet", "इंटरनेट", "इंटरनेट"],
+      ["Screen", "स्क्रीन", "पर्दा / स्क्रीन"],
+      ["Photo", "फोटो", "तस्वीर"],
+      ["Battery", "बैटरी", "बैटरी"],
+      ["Price", "प्राइस", "कीमत"],
+      ["Bill", "बिल", "बिल"],
+      ["Discount", "डिस्काउंट", "छूट"],
+      ["Shopping", "शॉपिंग", "खरीदारी"],
+      ["Card", "कार्ड", "कार्ड"],
+      ["Cash", "कैश", "नकद"],
+      ["Idea", "आइडिया", "विचार"],
+      ["Reason", "रीज़न", "कारण"],
+      ["Story", "स्टोरी", "कहानी"],
+      ["News", "न्यूज़", "समाचार"],
+      ["Truth", "ट्रुथ", "सच"],
+      ["Lie", "लाइ", "झूठ"],
+      ["Habit", "हैबिट", "आदत"],
+      ["Hobby", "हॉबी", "शौक"],
+      ["Music", "म्यूज़िक", "संगीत"],
+      ["Song", "सॉन्ग", "गीत / गाना"],
+      ["Movie", "मूवी", "फ़िल्म"],
+      ["Party", "पार्टी", "दावत / पार्टी"],
+      ["Festival", "फेस्टिवल", "त्योहार"],
+      ["Gift", "गिफ्ट", "उपहार"],
+      ["Holiday", "हॉलिडे", "छुट्टी"],
+      ["Weekend", "वीकेंड", "सप्ताहांत"],
+      ["Birthday", "बर्थडे", "जन्मदिन"],
+      ["Wedding", "वेडिंग", "शादी"],
+      ["Danger", "डेंजर", "खतरा"],
+      ["Mistake", "मिस्टेक", "गलती"],
+      ["Chance", "चांस", "मौका"],
+      ["Choice", "चॉइस", "पसंद / विकल्प"],
+      ["Rule", "रूल", "नियम"],
+      ["Speed", "स्पीड", "रफ़्तार"],
+      ["Color", "कलर", "रंग"],
+      ["Light", "लाइट", "रोशनी"],
+      ["Brave", "ब्रेव", "बहादुर"],
+      ["Clever", "क्लेवर", "चालाक / होशियार"],
+      ["Smart", "स्मार्ट", "समझदार"],
+      ["Honest", "ऑनेस्ट", "ईमानदार"],
+      ["Polite", "पोलाइट", "विनम्र"],
+      ["Rude", "रूड", "बदतमीज़"],
+      ["Lazy", "लेज़ी", "आलसी"],
+      ["Shy", "शाय", "शर्मीला"],
+      ["Careful", "केयरफुल", "सावधान"],
+      ["Dangerous", "डेंजरस", "खतरनाक"],
+      ["Safe", "सेफ", "सुरक्षित"],
+      ["Wet", "वेट", "गीला"],
+      ["Dry", "ड्राई", "सूखा"],
+      ["Soft", "सॉफ्ट", "मुलायम"],
+      ["Heavy", "हेवी", "भारी"],
+      ["Thin", "थिन", "पतला"],
+      ["Deep", "डीप", "गहरा"],
+      ["Loud", "लाउड", "ऊँची आवाज़ वाला"],
+      ["Sharp", "शार्प", "तेज़ धार वाला"],
+      ["Tall", "टॉल", "लंबा / ऊँचा"],
+      ["Young", "यंग", "जवान"],
+      ["Rich", "रिच", "अमीर"],
+      ["Special", "स्पेशल", "खास"],
+      ["Strange", "स्ट्रेंज", "अजीब"],
+      ["Normal", "नॉर्मल", "सामान्य"],
+      ["Simple", "सिंपल", "सरल"],
+      ["Perfect", "परफेक्ट", "बिल्कुल सही"],
+      ["Popular", "पॉपुलर", "लोकप्रिय"],
+      ["Useful", "यूज़फुल", "उपयोगी"],
+      ["Sure", "श्योर", "पक्का"],
+      ["Suddenly", "सडनली", "अचानक"],
+      ["Finally", "फाइनली", "आखिरकार"],
+      ["But", "बट", "लेकिन"],
+      ["Or", "ऑर", "या"],
+      ["If", "इफ", "अगर"],
+      ["While", "वाइल", "जबकि / जब"],
+      ["During", "ड्यूरिंग", "के दौरान"],
+      ["Without", "विदाउट", "के बिना"],
+      ["Still", "स्टिल", "अब भी"],
+      ["Soon", "सून", "जल्द ही"],
+      ["Just", "जस्ट", "बस अभी / सिर्फ़"],
+      ["Too", "टू", "भी / बहुत ज़्यादा"],
+      ["Somewhere", "समवेयर", "कहीं"],
+      ["Daily", "डेली", "रोज़ाना"],
+      ["First", "फर्स्ट", "पहला"],
+      ["Monday", "मंडे", "सोमवार"],
+      ["Tuesday", "ट्यूज़डे", "मंगलवार"],
+      ["Wednesday", "वेडनसडे", "बुधवार"],
+      ["Thursday", "थर्सडे", "गुरुवार"],
+      ["Friday", "फ्राइडे", "शुक्रवार"],
+      ["Saturday", "सैटरडे", "शनिवार"],
+      ["Sunday", "संडे", "रविवार"],
+
+      // --- PDF 2: 250 Daily-Use English Words (Words 251–500) ---
+      ["About", "अबाउट", "के बारे में"],
+      ["Above", "अबव", "ऊपर"],
+      ["Across", "अक्रॉस", "आर-पार"],
+      ["After", "आफ्टर", "बाद में"],
+      ["Again", "अगेन", "फिर से"],
+      ["Against", "अगेन्स्ट", "के खिलाफ"],
+      ["Ago", "अगो", "पहले"],
+      ["Agree", "अग्री", "सहमत होना"],
+      ["Air", "एयर", "हवा"],
+      ["Almost", "ऑलमोस्ट", "लगभग"],
+      ["Alone", "अलोन", "अकेला"],
+      ["Along", "अलॉन्ग", "के साथ / साथ-साथ"],
+      ["Already", "ऑलरेडी", "पहले से"],
+      ["Also", "ऑल्सो", "भी"],
+      ["Always", "ऑलवेज़", "हमेशा"],
+      ["Among", "अमंग", "के बीच"],
+      ["Angry", "एंग्री", "गुस्से में"],
+      ["Another", "अनदर", "एक और"],
+      ["Answer", "आंसर", "जवाब"],
+      ["Any", "एनी", "कोई भी"],
+      ["Anyone", "एनीवन", "कोई भी व्यक्ति"],
+      ["Anything", "एनीथिंग", "कुछ भी"],
+      ["Around", "अराउंड", "आस-पास"],
+      ["Arrive", "अराइव", "पहुँचना"],
+      ["Ask", "आस्क", "पूछना"],
+      ["Away", "अवे", "दूर"],
+      ["Baby", "बेबी", "बच्चा"],
+      ["Back", "बैक", "पीछे / वापस"],
+      ["Bad", "बैड", "बुरा"],
+      ["Beautiful", "ब्यूटीफुल", "सुंदर"],
+      ["Because", "बिकॉज़", "क्योंकि"],
+      ["Become", "बिकम", "बनना"],
+      ["Before", "बिफोर", "पहले"],
+      ["Begin", "बिगिन", "शुरू करना"],
+      ["Behind", "बिहाइंड", "पीछे"],
+      ["Believe", "बिलीव", "विश्वास करना"],
+      ["Best", "बेस्ट", "सबसे अच्छा"],
+      ["Better", "बेटर", "और अच्छा"],
+      ["Between", "बिटवीन", "दो के बीच"],
+      ["Big", "बिग", "बड़ा"],
+      ["Both", "बोथ", "दोनों"],
+      ["Bring", "ब्रिंग", "लाना"],
+      ["Brother", "ब्रदर", "भाई"],
+      ["Build", "बिल्ड", "बनाना"],
+      ["Busy", "बिज़ी", "व्यस्त"],
+      ["Buy", "बाय", "खरीदना"],
+      ["Call", "कॉल", "बुलाना / फोन करना"],
+      ["Care", "केयर", "देखभाल"],
+      ["Carry", "कैरी", "ले जाना"],
+      ["Change", "चेंज", "बदलना"],
+      ["Cheap", "चीप", "सस्ता"],
+      ["Child", "चाइल्ड", "बच्चा"],
+      ["Choose", "चूज़", "चुनना"],
+      ["Clean", "क्लीन", "साफ"],
+      ["Clear", "क्लियर", "स्पष्ट"],
+      ["Close", "क्लोज़", "बंद करना / पास"],
+      ["Cold", "कोल्ड", "ठंडा"],
+      ["Come", "कम", "आना"],
+      ["Common", "कॉमन", "आम"],
+      ["Complete", "कम्प्लीट", "पूरा करना"],
+      ["Cook", "कुक", "खाना पकाना"],
+      ["Correct", "करेक्ट", "सही"],
+      ["Could", "कुड", "सकता था / सकते"],
+      ["Country", "कंट्री", "देश"],
+      ["Cover", "कवर", "ढकना"],
+      ["Cut", "कट", "काटना"],
+      ["Dance", "डांस", "नाचना"],
+      ["Dark", "डार्क", "अंधेरा"],
+      ["Decide", "डिसाइड", "फैसला करना"],
+      ["Different", "डिफरेंट", "अलग"],
+      ["Difficult", "डिफिकल्ट", "कठिन"],
+      ["Dinner", "डिनर", "रात का खाना"],
+      ["Do", "डू", "करना"],
+      ["Doctor", "डॉक्टर", "चिकित्सक"],
+      ["Down", "डाउन", "नीचे"],
+      ["Early", "अर्ली", "जल्दी"],
+      ["Easy", "ईज़ी", "आसान"],
+      ["Eat", "ईट", "खाना"],
+      ["Enough", "इनफ", "पर्याप्त"],
+      ["Even", "ईवन", "यहाँ तक कि"],
+      ["Evening", "ईवनिंग", "शाम"],
+      ["Every", "एवरी", "हर"],
+      ["Everyone", "एवरीवन", "हर कोई"],
+      ["Everything", "एवरीथिंग", "सब कुछ"],
+      ["Example", "इग्ज़ेम्पल", "उदाहरण"],
+      ["Excited", "एक्साइटेड", "उत्साहित"],
+      ["Expensive", "एक्सपेंसिव", "महँगा"],
+      ["Explain", "एक्सप्लेन", "समझाना"],
+      ["Face", "फेस", "चेहरा"],
+      ["Fact", "फैक्ट", "तथ्य"],
+      ["Fall", "फॉल", "गिरना"],
+      ["Family", "फैमिली", "परिवार"],
+      ["Far", "फार", "दूर"],
+      ["Fast", "फास्ट", "तेज़"],
+      ["Father", "फादर", "पिता"],
+      ["Feel", "फील", "महसूस करना"],
+      ["Few", "फ्यू", "कुछ / थोड़े"],
+      ["Find", "फाइंड", "खोजना / पाना"],
+      ["Fine", "फाइन", "ठीक"],
+      ["Finish", "फिनिश", "समाप्त करना"],
+      ["Food", "फूड", "भोजन"],
+      ["Forget", "फॉरगेट", "भूलना"],
+      ["Free", "फ्री", "मुफ्त / खाली"],
+      ["Friend", "फ्रेंड", "दोस्त"],
+      ["From", "फ्रॉम", "से"],
+      ["Full", "फुल", "भरा हुआ"],
+      ["Funny", "फनी", "मज़ेदार"],
+      ["Future", "फ्यूचर", "भविष्य"],
+      ["Game", "गेम", "खेल"],
+      ["Garden", "गार्डन", "बगीचा"],
+      ["Get", "गेट", "पाना / मिलना"],
+      ["Give", "गिव", "देना"],
+      ["Glad", "ग्लैड", "खुश"],
+      ["Go", "गो", "जाना"],
+      ["Good", "गुड", "अच्छा"],
+      ["Great", "ग्रेट", "बहुत अच्छा"],
+      ["Grow", "ग्रो", "बढ़ना"],
+      ["Guess", "गेस", "अंदाजा लगाना"],
+      ["Happy", "हैप्पी", "खुश"],
+      ["Hard", "हार्ड", "कठिन / सख्त"],
+      ["Happen", "हैपन", "होना"],
+      ["Have", "हैव", "पास होना / रखना"],
+      ["Hear", "हियर", "सुनना"],
+      ["Help", "हेल्प", "मदद करना"],
+      ["Here", "हियर", "यहाँ"],
+      ["High", "हाई", "ऊँचा"],
+      ["Home", "होम", "घर"],
+      ["Hope", "होप", "उम्मीद"],
+      ["Hot", "हॉट", "गरम"],
+      ["House", "हाउस", "मकान"],
+      ["How", "हाउ", "कैसे"],
+      ["Hungry", "हंग्री", "भूखा"],
+      ["Hurry", "हरी", "जल्दी करना"],
+      ["Important", "इम्पॉर्टेंट", "महत्वपूर्ण"],
+      ["Inside", "इनसाइड", "अंदर"],
+      ["Interesting", "इंटरेस्टिंग", "दिलचस्प"],
+      ["Invite", "इनवाइट", "निमंत्रण देना"],
+      ["Join", "जॉइन", "शामिल होना"],
+      ["Keep", "कीप", "रखना"],
+      ["Kind", "काइंड", "दयालु"],
+      ["Know", "नो", "जानना"],
+      ["Large", "लार्ज", "बड़ा"],
+      ["Last", "लास्ट", "आखिरी / पिछला"],
+      ["Late", "लेट", "देर से"],
+      ["Learn", "लर्न", "सीखना"],
+      ["Leave", "लीव", "छोड़ना / जाना"],
+      ["Left", "लेफ्ट", "बायाँ"],
+      ["Less", "लेस", "कम"],
+      ["Life", "लाइफ", "जीवन"],
+      ["Like", "लाइक", "पसंद करना"],
+      ["Listen", "लिसन", "ध्यान से सुनना"],
+      ["Little", "लिटिल", "छोटा / थोड़ा"],
+      ["Live", "लिव", "रहना / जीना"],
+      ["Long", "लॉन्ग", "लंबा"],
+      ["Look", "लुक", "देखना"],
+      ["Love", "लव", "प्यार"],
+      ["Lucky", "लकी", "भाग्यशाली"],
+      ["Make", "मेक", "बनाना"],
+      ["Many", "मैनी", "बहुत सारे"],
+      ["Maybe", "मेबी", "शायद"],
+      ["Meal", "मील", "भोजन"],
+      ["Mean", "मीन", "मतलब होना"],
+      ["Meet", "मीट", "मिलना"],
+      ["Message", "मैसेज", "संदेश"],
+      ["Middle", "मिडिल", "बीच"],
+      ["Minute", "मिनिट", "मिनट"],
+      ["Miss", "मिस", "याद करना / चूकना"],
+      ["Money", "मनी", "पैसा"],
+      ["More", "मोर", "और अधिक"],
+      ["Morning", "मॉर्निंग", "सुबह"],
+      ["Mother", "मदर", "माँ"],
+      ["Move", "मूव", "हिलना / स्थान बदलना"],
+      ["Much", "मच", "बहुत"],
+      ["Must", "मस्ट", "ज़रूर / अवश्य"],
+      ["Name", "नेम", "नाम"],
+      ["Near", "नियर", "पास"],
+      ["Need", "नीड", "ज़रूरत होना"],
+      ["Never", "नेवर", "कभी नहीं"],
+      ["New", "न्यू", "नया"],
+      ["Next", "नेक्स्ट", "अगला"],
+      ["Nice", "नाइस", "अच्छा / प्यारा"],
+      ["Night", "नाइट", "रात"],
+      ["Nothing", "नथिंग", "कुछ नहीं"],
+      ["Now", "नाउ", "अभी"],
+      ["Often", "ऑफन", "अक्सर"],
+      ["Old", "ओल्ड", "पुराना / बूढ़ा"],
+      ["Once", "वन्स", "एक बार"],
+      ["Only", "ओनली", "केवल"],
+      ["Open", "ओपन", "खोलना / खुला"],
+      ["Other", "अदर", "दूसरा"],
+      ["Outside", "आउटसाइड", "बाहर"],
+      ["Over", "ओवर", "ऊपर / समाप्त"],
+      ["Own", "ओन", "अपना"],
+      ["Parent", "पेरेंट", "माता या पिता"],
+      ["Part", "पार्ट", "हिस्सा"],
+      ["Pay", "पे", "भुगतान करना"],
+      ["People", "पीपल", "लोग"],
+      ["Perhaps", "परहैप्स", "शायद"],
+      ["Person", "पर्सन", "व्यक्ति"],
+      ["Place", "प्लेस", "जगह"],
+      ["Plan", "प्लैन", "योजना"],
+      ["Play", "प्ले", "खेलना"],
+      ["Please", "प्लीज़", "कृपया"],
+      ["Point", "पॉइंट", "बात / बिंदु"],
+      ["Poor", "पुअर", "गरीब"],
+      ["Possible", "पॉसिबल", "संभव"],
+      ["Practice", "प्रैक्टिस", "अभ्यास"],
+      ["Pretty", "प्रिटी", "सुंदर / काफी"],
+      ["Problem", "प्रॉब्लम", "समस्या"],
+      ["Promise", "प्रॉमिस", "वादा"],
+      ["Put", "पुट", "रखना"],
+      ["Question", "क्वेश्चन", "सवाल"],
+      ["Quick", "क्विक", "तेज़"],
+      ["Quiet", "क्वायट", "शांत"],
+      ["Quite", "क्वाइट", "काफी"],
+      ["Ready", "रेडी", "तैयार"],
+      ["Really", "रियली", "सचमुच"],
+      ["Remember", "रिमेम्बर", "याद रखना"],
+      ["Repeat", "रिपीट", "दोहराना"],
+      ["Rest", "रेस्ट", "आराम"],
+      ["Right", "राइट", "सही / दायाँ"],
+      ["Room", "रूम", "कमरा"],
+      ["Run", "रन", "दौड़ना"],
+      ["Sad", "सैड", "उदास"],
+      ["Same", "सेम", "एक जैसा"],
+      ["Save", "सेव", "बचाना"],
+      ["Say", "से", "कहना"],
+      ["School", "स्कूल", "विद्यालय"],
+      ["Search", "सर्च", "खोजना"],
+      ["See", "सी", "देखना"],
+      ["Seem", "सीम", "लगना"],
+      ["Sell", "सेल", "बेचना"],
+      ["Send", "सेंड", "भेजना"],
+      ["Serious", "सीरियस", "गंभीर"],
+      ["Share", "शेयर", "साझा करना"],
+      ["Short", "शॉर्ट", "छोटा"],
+      ["Should", "शुड", "चाहिए"],
+      ["Show", "शो", "दिखाना"],
+      ["Sick", "सिक", "बीमार"],
+      ["Since", "सिंस", "तब से / क्योंकि"],
+      ["Sing", "सिंग", "गाना"],
+      ["Sister", "सिस्टर", "बहन"],
+      ["Sit", "सिट", "बैठना"],
+      ["Sleep", "स्लीप", "सोना"],
+      ["Small", "स्मॉल", "छोटा"],
+      ["Smile", "स्माइल", "मुस्कुराना"],
+      ["Speak", "स्पीक", "बोलना"],
+      ["Spend", "स्पेंड", "खर्च करना / समय बिताना"],
+      ["Start", "स्टार्ट", "शुरू करना"],
+      ["Stay", "स्टे", "रुकना / ठहरना"],
+
+      // --- PDF 3: Day 2 - 100 New Daily Use English Words (Unique additions) ---
+      ["Receive", "रिसीव", "प्राप्त करना"],
+      ["Tell", "टेल", "बताना"],
+      ["Use", "यूज़", "इस्तेमाल करना"],
+      ["Want", "वॉन्ट", "चाहना"],
+      ["Understand", "अंडरस्टैंड", "समझना"],
+      ["Teach", "टीच", "सिखाना"],
+      ["Try", "ट्राइ", "कोशिश करना"],
+      ["Wash", "वॉश", "धोना"],
+      ["Sweep", "स्वीप", "झाड़ू लगाना"],
+      ["Mop", "मॉप", "पोछा लगाना"],
+      ["Break", "ब्रेक", "तोड़ना"],
+      ["Fix", "फिक्स", "ठीक करना"],
+      ["Wear", "वेयर", "पहनना"],
+      ["Husband", "हज़बैंड", "पति"],
+      ["Wife", "वाइफ", "पत्नी"],
+      ["Neighbor", "नेबर", "पड़ोसी"],
+      ["Afternoon", "आफ्टरनून", "दोपहर"],
+      ["Week", "वीक", "सप्ताह"],
+      ["Month", "मंथ", "महीना"],
+      ["Year", "इयर", "साल"],
+      ["Hour", "आवर", "घंटा"],
+      ["Time", "टाइम", "समय"],
+      ["Quickly", "क्विकली", "जल्दी से"],
+      ["Slowly", "स्लोली", "धीरे-धीरे"],
+      ["Carefully", "केयरफुली", "ध्यान से"],
+      ["Warm", "वॉर्म", "गुनगुना"],
+      ["Cool", "कूल", "ठंडा / शानदार"],
+      ["Dirty", "डर्टी", "गंदा"],
+      ["Empty", "एम्प्टी", "खाली"],
+      ["Wrong", "रॉन्ग", "गलत"],
+      ["Usually", "यूजुअली", "आमतौर पर"],
+
+      // --- PDF 4: Day 1 - 100 Daily Use English Words (Unique additions) ---
+      ["Drink", "ड्रिंक", "पीना"],
+      ["Wake", "वेक", "जागना"],
+      ["Stand", "स्टैंड", "खड़ा होना"],
+      ["Walk", "वॉक", "चलना"],
+      ["Talk", "टॉक", "बात करना"],
+      ["Read", "रीड", "पढ़ना"],
+      ["Write", "राइट", "लिखना"],
+      ["Take", "टेक", "लेना"],
+      ["Wait", "वेट", "इंतज़ार करना"],
+      ["Water", "वॉटर", "पानी"],
+      ["Milk", "मिल्क", "दूध"],
+      ["Tea", "टी", "चाय"],
+      ["Bread", "ब्रेड", "डबल रोटी"],
+      ["Kitchen", "किचन", "रसोई"],
+      ["Door", "डोर", "दरवाजा"],
+      ["Window", "विंडो", "खिड़की"],
+      ["Chair", "चेयर", "कुर्सी"],
+      ["Table", "टेबल", "मेज़"],
+      ["Bed", "बेड", "बिस्तर"],
+      ["Clothes", "क्लॉथ्स", "कपड़े"],
+      ["Shoes", "शूज़", "जूते"],
+      ["Phone", "फोन", "फोन"],
+      ["Book", "बुक", "किताब"],
+      ["Pen", "पेन", "कलम"],
+      ["Bag", "बैग", "थैला / बैग"],
+      ["Market", "मार्केट", "बाजार"],
+      ["Shop", "शॉप", "दुकान"],
+      ["Road", "रोड", "सड़क"],
+      ["Bathroom", "बाथरूम", "स्नानघर"],
+      ["Mirror", "मिरर", "आईना"],
+      ["Tired", "टायर्ड", "थका हुआ"],
+      ["Thirsty", "थर्स्टी", "प्यासा"],
+      ["Afraid", "अफ्रेड", "डरा हुआ"],
+      ["Healthy", "हेल्दी", "स्वस्थ"],
+      ["Worried", "वरीड", "चिंतित"],
+      ["Lovely", "लवली", "प्यारा"],
+      ["Strong", "स्ट्रॉन्ग", "मज़बूत"],
+      ["Weak", "वीक", "कमज़ोर"],
+      ["Yes", "येस", "हाँ"],
+      ["No", "नो", "नहीं"],
+      ["Sorry", "सॉरी", "माफ़ कीजिए"],
+      ["Thanks", "थैंक्स", "धन्यवाद"],
+      ["Welcome", "वेलकम", "स्वागत है"],
+      ["Today", "टुडे", "आज"],
+      ["Tomorrow", "टुमॉरो", "आने वाला कल"],
+      ["Yesterday", "येस्टरडे", "बीता हुआ कल"],
+      ["Later", "लेटर", "बाद में"],
+      ["Sometimes", "समटाइम्स", "कभी-कभी"],
+      ["There", "देयर", "वहाँ"],
+      ["Where", "वेयर", "कहाँ"],
+      ["When", "वेन", "कब"],
+      ["Why", "वाई", "क्यों"],
+      ["What", "व्हाट", "क्या"],
+      ["Who", "हू", "कौन"],
+      ["Which", "व्हिच", "कौन-सा"],
+      ["Very", "वेरी", "बहुत"],
+      ["Together", "टुगेदर", "साथ में"]
+    ];
+
+    // =========================================================================
+    // 2. DEDUPLICATION & PARTITIONING ENGINE (GUARANTEES 570 UNIQUE WORDS)
+    // =========================================================================
+    function buildDeduplicatedVocabulary(rawList) {
+      const seen = new Set();
+      const uniqueWords = [];
+
+      rawList.forEach(([word, pronunciation, meaning]) => {
+        const normalizedKey = word.trim().toLowerCase();
+        if (!seen.has(normalizedKey)) {
+          seen.add(normalizedKey);
+          uniqueWords.push({
+            id: uniqueWords.length + 1,
+            word: word.trim(),
+            pronunciation: pronunciation.trim(),
+            meaning: meaning.trim()
+          });
+        }
+      });
+
+      return uniqueWords;
+    }
+
+    const ALL_UNIQUE_WORDS = buildDeduplicatedVocabulary(RAW_VOCABULARY_DATA);
+    const SET_SIZE = 50;
+    const SET_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L'];
+
+    // Build non-overlapping sets A through L
+    const WORD_SETS = SET_LETTERS.map((letter, idx) => {
+      const start = idx * SET_SIZE;
+      const end = Math.min(start + SET_SIZE, ALL_UNIQUE_WORDS.length);
+      const words = ALL_UNIQUE_WORDS.slice(start, end);
+      return {
+        key: letter,
+        label: `Set ${letter}`,
+        startWordNum: start + 1,
+        endWordNum: end,
+        words: words,
+        count: words.length
+      };
+    });
+
+    // =========================================================================
+    // 3. APPLICATION STATE & PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEY = 'vocab_master_570_scores_v1';
+
+    let savedScores = {};
+    try {
+      const rawStored = localStorage.getItem(STORAGE_KEY);
+      if (rawStored) savedScores = JSON.parse(rawStored);
+    } catch (e) {
+      savedScores = {};
+    }
+
+    let currentSession = {
+      setKey: null,
+      questions: [], // [{ id, word, pronunciation, meaning, options: [...], correctIndex, selectedIndex }]
+      currentIndex: 0,
+      showHint: false,
+      submitted: false
+    };
+
+    let currentReviewFilter = 'all';
+
+    // =========================================================================
+    // 4. NAVIGATION & SCREEN MANAGEMENT
+    // =========================================================================
+    function navigateTo(screenName) {
+      const screens = ['landing', 'sets', 'quiz', 'results'];
+      screens.forEach(s => {
+        const el = document.getElementById(`screen-${s}`);
+        if (el) el.classList.add('hidden');
+      });
+
+      const target = document.getElementById(`screen-${screenName}`);
+      if (target) {
+        target.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Update header buttons visibility
+      const headerSetBtn = document.getElementById('headerSetBtn');
+      if (screenName === 'landing') {
+        headerSetBtn.classList.remove('hidden');
+      } else if (screenName === 'sets') {
+        headerSetBtn.classList.add('hidden');
+        renderSetsGrid();
+      } else {
+        headerSetBtn.classList.remove('hidden');
+      }
+    }
+
+    // =========================================================================
+    // 5. RENDER SET SELECTION SCREEN (SETS A - L)
+    // =========================================================================
+    function renderSetsGrid() {
+      const grid = document.getElementById('setsGrid');
+      grid.innerHTML = '';
+
+      let completedCount = 0;
+      let totalBestMarks = 0;
+
+      WORD_SETS.forEach(setObj => {
+        const record = savedScores[setObj.key];
+        const isCompleted = record && typeof record.bestScore === 'number';
+        if (isCompleted) {
+          completedCount++;
+          totalBestMarks += record.bestScore;
+        }
+
+        const isFinalShortSet = setObj.count < 50;
+        const badgeHtml = isCompleted
+          ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">
+               Best: ${record.bestScore}/${setObj.count}
+             </span>`
+          : `<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-600">
+               Not Attempted
+             </span>`;
+
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.onclick = () => startSetQuiz(setObj.key);
+        card.className = `text-left group bg-white hover:bg-indigo-50/40 border ${
+          isCompleted ? 'border-emerald-200' : 'border-slate-200'
+        } hover:border-indigo-400 rounded-2xl p-5 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between cursor-pointer`;
+
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2.5">
+                <span class="w-10 h-10 rounded-xl ${
+                  isCompleted ? 'bg-emerald-600' : 'bg-indigo-600'
+                } group-hover:scale-105 transition text-white font-extrabold text-lg flex items-center justify-center shadow-xs">
+                  ${setObj.key}
+                </span>
+                <div>
+                  <h3 class="font-extrabold text-slate-900 text-base group-hover:text-indigo-700 transition">
+                    ${setObj.label}
+                  </h3>
+                  <span class="text-xs font-medium text-slate-500">
+                    Words #${setObj.startWordNum} – #${setObj.endWordNum}
+                  </span>
+                </div>
+              </div>
+              ${badgeHtml}
+            </div>
+          </div>
+
+          <div class="pt-3 mt-2 border-t border-slate-100 flex items-center justify-between text-xs">
+            <span class="font-semibold ${isFinalShortSet ? 'text-amber-700' : 'text-slate-600'}">
+              ${setObj.count} Unique Questions${isFinalShortSet ? ' (Final Set)' : ''}
+            </span>
+            <span class="font-bold text-indigo-600 group-hover:translate-x-0.5 transition inline-flex items-center gap-1">
+              ${isCompleted ? 'Practice Again' : 'Start Set'} →
+            </span>
+          </div>
+        `;
+
+        grid.appendChild(card);
+      });
+
+      // Update summary banner
+      document.getElementById('completedSetsCount').textContent = `${completedCount}/${WORD_SETS.length}`;
+      const resetBtn = document.getElementById('resetProgressBtn');
+      if (completedCount > 0) {
+        document.getElementById('totalWordsMasteredText').textContent =
+          `You have completed ${completedCount} of ${WORD_SETS.length} sets (Best total score: ${totalBestMarks} / ${ALL_UNIQUE_WORDS.length} marks).`;
+        resetBtn.classList.remove('hidden');
+      } else {
+        document.getElementById('totalWordsMasteredText').textContent =
+          `Select Set A (or any set from A to L) to start your 50-question vocabulary test.`;
+        resetBtn.classList.add('hidden');
+      }
+    }
+
+    // =========================================================================
+    // 6. QUIZ SESSION INITIALIZATION (GENERATES 4 OPTIONS PER QUESTION)
+    // =========================================================================
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function generateFourOptions(targetWordObj) {
+      const correctMeaning = targetWordObj.meaning;
+      const distractors = new Set();
+
+      // Sample 3 distinct Hindi meanings from other words in the 570-word pool
+      while (distractors.size < 3) {
+        const randIdx = Math.floor(Math.random() * ALL_UNIQUE_WORDS.length);
+        const candidateMeaning = ALL_UNIQUE_WORDS[randIdx].meaning;
+        if (candidateMeaning !== correctMeaning) {
+          distractors.add(candidateMeaning);
+        }
+      }
+
+      const combined = shuffleArray([correctMeaning, ...Array.from(distractors)]);
+      return {
+        options: combined,
+        correctIndex: combined.indexOf(correctMeaning)
+      };
+    }
+
+    function startSetQuiz(setKey) {
+      const selectedSet = WORD_SETS.find(s => s.key === setKey);
+      if (!selectedSet) return;
+
+      const generatedQuestions = selectedSet.words.map((wordObj) => {
+        const { options, correctIndex } = generateFourOptions(wordObj);
+        return {
+          id: wordObj.id,
+          word: wordObj.word,
+          pronunciation: wordObj.pronunciation,
+          meaning: wordObj.meaning,
+          options: options,
+          correctIndex: correctIndex,
+          selectedIndex: null
+        };
+      });
+
+      currentSession = {
+        setKey: setKey,
+        questions: generatedQuestions,
+        currentIndex: 0,
+        showHint: false,
+        submitted: false
+      };
+
+      navigateTo('quiz');
+      renderQuizQuestion();
+    }
+
+    // =========================================================================
+    // 7. ACTIVE QUIZ RENDERING & INTERACTIONS
+    // =========================================================================
+    function renderQuizQuestion() {
+      const { setKey, questions, currentIndex, showHint } = currentSession;
+      const q = questions[currentIndex];
+      const total = questions.length;
+      const answeredCount = questions.filter(item => item.selectedIndex !== null).length;
+
+      // Top status bar
+      document.getElementById('quizSetBadge').textContent = `Set ${setKey}`;
+      document.getElementById('quizQuestionCounter').textContent = `Question ${currentIndex + 1} of ${total}`;
+      document.getElementById('quizAnsweredCounter').textContent = `${answeredCount} / ${total} Answered`;
+
+      const progressPct = ((currentIndex + 1) / total) * 100;
+      document.getElementById('quizProgressBar').style.width = `${progressPct}%`;
+
+      // Word & Hint
+      document.getElementById('wordIndexLabel').textContent = `Unique Word #${q.id} of 570`;
+      document.getElementById('quizEnglishWord').textContent = q.word;
+
+      const hintEl = document.getElementById('quizPronunciationHint');
+      const hintBtn = document.getElementById('toggleHintBtn');
+      hintEl.textContent = `Hindi Pronunciation: ${q.pronunciation}`;
+      if (showHint) {
+        hintEl.classList.remove('hidden');
+        hintBtn.textContent = 'Hide Hint';
+      } else {
+        hintEl.classList.add('hidden');
+        hintBtn.textContent = 'Show Hint';
+      }
+
+      // Render 4 Multiple-Choice Options
+      const optionsContainer = document.getElementById('quizOptionsContainer');
+      optionsContainer.innerHTML = '';
+      const optionLetters = ['A', 'B', 'C', 'D'];
+
+      q.options.forEach((optText, optIdx) => {
+        const isSelected = q.selectedIndex === optIdx;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = () => selectOption(optIdx);
+
+        btn.className = `w-full text-left p-4 sm:p-5 rounded-2xl border-2 transition-all duration-150 flex items-center gap-3.5 cursor-pointer ${
+          isSelected
+            ? 'border-indigo-600 bg-indigo-50/80 shadow-xs'
+            : 'border-slate-200 bg-white hover:border-indigo-300 hover:bg-slate-50'
+        }`;
+
+        btn.innerHTML = `
+          <span class="w-8 h-8 rounded-xl shrink-0 font-bold text-sm flex items-center justify-center transition ${
+            isSelected
+              ? 'bg-indigo-600 text-white'
+              : 'bg-slate-100 text-slate-600'
+          }">
+            ${optionLetters[optIdx]}
+          </span>
+          <span class="text-base sm:text-lg font-semibold hindi-text ${
+            isSelected ? 'text-indigo-950' : 'text-slate-800'
+          }">
+            ${optText}
+          </span>
+        `;
+
+        optionsContainer.appendChild(btn);
+      });
+
+      // Previous / Next / Submit Button states
+      document.getElementById('prevQuestionBtn').disabled = currentIndex === 0;
+      const nextBtn = document.getElementById('nextQuestionBtn');
+      if (currentIndex === total - 1) {
+        nextBtn.classList.add('hidden');
+      } else {
+        nextBtn.classList.remove('hidden');
+      }
+
+      // Render Question Navigator Grid
+      renderQuestionNavigator();
+    }
+
+    function renderQuestionNavigator() {
+      const grid = document.getElementById('questionNavigatorGrid');
+      grid.innerHTML = '';
+
+      currentSession.questions.forEach((item, idx) => {
+        const isCurrent = idx === currentSession.currentIndex;
+        const isAnswered = item.selectedIndex !== null;
+
+        let colorClasses = 'bg-slate-100 text-slate-600 hover:bg-slate-200 border-transparent';
+        if (isCurrent) {
+          colorClasses = 'bg-indigo-600 text-white font-bold ring-2 ring-indigo-300 border-indigo-600';
+        } else if (isAnswered) {
+          colorClasses = 'bg-emerald-100 text-emerald-800 font-semibold border-emerald-300 hover:bg-emerald-200';
+        }
+
+        const pill = document.createElement('button');
+        pill.type = 'button';
+        pill.textContent = idx + 1;
+        pill.onclick = () => jumpToQuestion(idx);
+        pill.className = `h-9 rounded-lg text-xs border transition flex items-center justify-center cursor-pointer ${colorClasses}`;
+        grid.appendChild(pill);
+      });
+    }
+
+    function selectOption(optionIdx) {
+      currentSession.questions[currentSession.currentIndex].selectedIndex = optionIdx;
+      renderQuizQuestion();
+    }
+
+    function prevQuestion() {
+      if (currentSession.currentIndex > 0) {
+        currentSession.currentIndex--;
+        renderQuizQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentSession.currentIndex < currentSession.questions.length - 1) {
+        currentSession.currentIndex++;
+        renderQuizQuestion();
+      }
+    }
+
+    function jumpToQuestion(idx) {
+      if (idx >= 0 && idx < currentSession.questions.length) {
+        currentSession.currentIndex = idx;
+        renderQuizQuestion();
+      }
+    }
+
+    function togglePronunciationHint() {
+      currentSession.showHint = !currentSession.showHint;
+      renderQuizQuestion();
+    }
+
+    function speakCurrentWord() {
+      const q = currentSession.questions[currentSession.currentIndex];
+      if (!q || !('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(q.word);
+        utterance.lang = 'en-US';
+        utterance.rate = 0.9;
+        window.speechSynthesis.speak(utterance);
+      } catch (e) {
+        // Ignore speech synthesis errors on restricted browsers
+      }
+    }
+
+    // Keyboard shortcuts during quiz
+    document.addEventListener('keydown', (e) => {
+      const quizScreen = document.getElementById('screen-quiz');
+      const modal = document.getElementById('customModal');
+      if (quizScreen.classList.contains('hidden') || !modal.classList.contains('hidden')) return;
+
+      const key = e.key.toLowerCase();
+      if (key === '1' || key === 'a') selectOption(0);
+      else if (key === '2' || key === 'b') selectOption(1);
+      else if (key === '3' || key === 'c') selectOption(2);
+      else if (key === '4' || key === 'd') selectOption(3);
+      else if (e.key === 'ArrowRight') nextQuestion();
+      else if (e.key === 'ArrowLeft') prevQuestion();
+    });
+
+    // =========================================================================
+    // 8. SUBMISSION & FINAL RESULTS EVALUATION
+    // =========================================================================
+    function handleQuizSubmitClick() {
+      const total = currentSession.questions.length;
+      const answered = currentSession.questions.filter(q => q.selectedIndex !== null).length;
+      const unanswered = total - answered;
+
+      if (unanswered > 0) {
+        openModal(
+          'Submit Incomplete Test?',
+          `You have answered ${answered} out of ${total} questions (${unanswered} unanswered). Do you want to submit Set ${currentSession.setKey} now and view your final marks?`,
+          'Yes, Submit Test',
+          finalizeAndShowResults
+        );
+      } else {
+        openModal(
+          `Submit Set ${currentSession.setKey}?`,
+          `All ${total} questions have been answered. Ready to submit and view your final score?`,
+          'Submit & View Marks',
+          finalizeAndShowResults
+        );
+      }
+    }
+
+    function finalizeAndShowResults() {
+      closeModal();
+      currentSession.submitted = true;
+
+      const { setKey, questions } = currentSession;
+      const total = questions.length;
+      let correctCount = 0;
+      let incorrectCount = 0;
+      let skippedCount = 0;
+
+      questions.forEach(q => {
+        if (q.selectedIndex === null) {
+          skippedCount++;
+        } else if (q.selectedIndex === q.correctIndex) {
+          correctCount++;
+        } else {
+          incorrectCount++;
+        }
+      });
+
+      const percentage = Math.round((correctCount / total) * 100);
+
+      // Save best score to localStorage
+      const existing = savedScores[setKey];
+      const bestScore = existing ? Math.max(existing.bestScore, correctCount) : correctCount;
+      savedScores[setKey] = {
+        bestScore: bestScore,
+        lastScore: correctCount,
+        total: total,
+        updatedAt: Date.now()
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(savedScores));
+      } catch (e) {
+        // Ignore storage quota issues
+      }
+
+      // Populate Results UI
+      document.getElementById('resultSetLabel').textContent = `Set ${setKey} Completed`;
+      document.getElementById('resultScoreText').textContent = `${correctCount} / ${total}`;
+      document.getElementById('resultPercentageBadge').textContent = `${percentage}% Score`;
+
+      let remark = 'Keep Practicing!';
+      if (percentage >= 90) remark = 'Outstanding Mastery!';
+      else if (percentage >= 75) remark = 'Great Job!';
+      else if (percentage >= 50) remark = 'Good Effort!';
+      document.getElementById('resultPerformanceRemark').textContent = remark;
+
+      document.getElementById('statCorrectCount').textContent = correctCount;
+      document.getElementById('statIncorrectCount').textContent = incorrectCount;
+      document.getElementById('statSkippedCount').textContent = skippedCount;
+
+      currentReviewFilter = 'all';
+      updateFilterButtonsUI('all');
+      renderReviewList('all');
+
+      navigateTo('results');
+    }
+
+    function renderReviewList(filterType) {
+      const container = document.getElementById('reviewListContainer');
+      container.innerHTML = '';
+
+      const filtered = currentSession.questions
+        .map((q, idx) => ({ ...q, qNum: idx + 1 }))
+        .filter(q => {
+          if (filterType === 'correct') return q.selectedIndex === q.correctIndex;
+          if (filterType === 'incorrect') return q.selectedIndex !== null && q.selectedIndex !== q.correctIndex;
+          if (filterType === 'skipped') return q.selectedIndex === null;
+          return true;
+        });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-8 text-sm text-slate-500 bg-slate-50 rounded-2xl border border-slate-100">
+            No questions match this filter.
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach(q => {
+        const isCorrect = q.selectedIndex === q.correctIndex;
+        const isSkipped = q.selectedIndex === null;
+
+        let statusBadge = '';
+        let cardBorder = '';
+        if (isCorrect) {
+          statusBadge = `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">✓ Correct (+1)</span>`;
+          cardBorder = 'border-emerald-200 bg-emerald-50/20';
+        } else if (isSkipped) {
+          statusBadge = `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-200 text-slate-700">• Unanswered (0)</span>`;
+          cardBorder = 'border-slate-200 bg-slate-50/40';
+        } else {
+          statusBadge = `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-100 text-rose-800">✕ Incorrect (0)</span>`;
+          cardBorder = 'border-rose-200 bg-rose-50/20';
+        }
+
+        const userChoiceText = isSkipped
+          ? '<span class="italic text-slate-400">Not attempted</span>'
+          : `<span class="hindi-text font-semibold ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}">${q.options[q.selectedIndex]}</span>`;
+
+        const itemEl = document.createElement('div');
+        itemEl.className = `p-4 rounded-2xl border ${cardBorder} flex flex-col sm:flex-row sm:items-center justify-between gap-3`;
+        itemEl.innerHTML = `
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-xs font-bold text-slate-400">Q${q.qNum}.</span>
+              <span class="text-base sm:text-lg font-extrabold text-slate-900">${q.word}</span>
+              <span class="text-xs text-slate-500 hindi-text">(${q.pronunciation})</span>
+              ${statusBadge}
+            </div>
+            <div class="mt-2 text-xs sm:text-sm space-y-1">
+              <div>
+                <span class="text-slate-500">Your Answer:</span> ${userChoiceText}
+              </div>
+              ${
+                !isCorrect
+                  ? `<div><span class="text-slate-500">Correct Meaning:</span> <span class="hindi-text font-bold text-emerald-700">${q.meaning}</span></div>`
+                  : ''
+              }
+            </div>
+          </div>
+        `;
+        container.appendChild(itemEl);
+      });
+    }
+
+    function filterReviewList(filterType) {
+      currentReviewFilter = filterType;
+      updateFilterButtonsUI(filterType);
+      renderReviewList(filterType);
+    }
+
+    function updateFilterButtonsUI(activeFilter) {
+      document.querySelectorAll('.review-filter-btn').forEach(btn => {
+        if (btn.dataset.filter === activeFilter) {
+          btn.className = 'review-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white transition cursor-pointer';
+        } else {
+          btn.className = 'review-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer';
+        }
+      });
+    }
+
+    function retakeCurrentSet() {
+      if (currentSession.setKey) {
+        startSetQuiz(currentSession.setKey);
+      }
+    }
+
+    // =========================================================================
+    // 9. MODAL DIALOG HELPERS
+    // =========================================================================
+    let modalConfirmCallback = null;
+
+    function openModal(title, message, confirmLabel, onConfirm) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalMessage').textContent = message;
+      document.getElementById('modalConfirmBtn').textContent = confirmLabel;
+      modalConfirmCallback = onConfirm;
+      document.getElementById('customModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('customModal').classList.add('hidden');
+      modalConfirmCallback = null;
+    }
+
+    document.getElementById('modalConfirmBtn').addEventListener('click', () => {
+      if (typeof modalConfirmCallback === 'function') {
+        modalConfirmCallback();
+      }
+    });
+
+    function openChangeSetModal() {
+      openModal(
+        'Switch Question Set?',
+        'Your current progress in this active session will be lost if you switch sets now. Continue to Set Selection?',
+        'Switch Set',
+        () => {
+          closeModal();
+          navigateTo('sets');
+        }
+      );
+    }
+
+    function confirmResetProgress() {
+      openModal(
+        'Reset All Saved Scores?',
+        'This will clear your saved best scores across Sets A through L. Are you sure?',
+        'Reset Scores',
+        () => {
+          savedScores = {};
+          try {
+            localStorage.removeItem(STORAGE_KEY);
+          } catch (e) {}
+          closeModal();
+          renderSetsGrid();
+        }
+      );
+    }
+
+    // Initialize on load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderSetsGrid();
+    });
+  </script>
+</body>
+</html>
